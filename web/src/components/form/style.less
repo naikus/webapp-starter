@@ -1,7 +1,7 @@
 @import "@less/vars.less";
 
 @field-container-padding: @padding-container;
-@radio-indictor-size: @padding-container;
+@radio-indictor-size: 16px;
 
 form {
   label {
@@ -205,7 +205,7 @@ form {
   &.inline {
     display: inline-block;
   }
-  
+
 }
 
 .field-group {
@@ -225,7 +225,7 @@ form {
 .radio-group-item {
   display: inline-flex;
   align-items: center;
-  // margin: 0 @padding-tiny;  
+  // margin: 0 @padding-tiny;
 }
 .radio-group-label {
   cursor: pointer;
@@ -359,7 +359,7 @@ form {
       color: var(--text-color);
       max-height: 225px;
       overflow-y: auto;
-  
+
       > .file-item {
         display: flex;
         // justify-content: space-between;
@@ -371,7 +371,7 @@ form {
         &:hover {
           background-color: rgba(0,0,0,0.04);
         }
-  
+
         > .icon-file {
           font-size: 1.1em;
           margin: auto 1px;
@@ -379,7 +379,7 @@ form {
           background-color: rgba(0,0,0,0.04);
           border-radius: @input-border-radius;
         }
-  
+
         > .file-details {
           display: flex;
           flex-direction: column;
@@ -399,7 +399,7 @@ form {
             }
           }
         }
-  
+
         > .icon {
           margin: auto 1px;
           cursor: pointer;
