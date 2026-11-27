@@ -1,5 +1,6 @@
 /* global */
 import {defineConfig} from "eslint/config";
+import reactHooks from "eslint-plugin-react-hooks";
 
 const rules = {
   semi: ["warn", "always"],
@@ -83,6 +84,9 @@ export default defineConfig([
     },
     rules
   },
+
+  // Web
+  reactHooks.configs.flat["recommended"],
   {
     name: "web",
     basePath: "./web",

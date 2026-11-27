@@ -240,13 +240,21 @@ const MyForm = props => {
             {label: "Option 2", value: "option2"}
           ]} />
           <Field id="subs" label="Subscribe to my newsletter" name="subscribe" type="checkbox" />
+          <Field id="temperature" name="temperature" label="Temperature" 
+            defaultValue={5.5}
+            type="range"
+            min="0.0"
+            max="10.0"
+            step="0.1"
+            // list="temperature_list"
+            format={(o) => parseFloat(o).toFixed(1)} />
         </FieldGroup>
         <Field name="hobbies"
-            placeholder="Enter multiple separated by comma"
-            type="multival"
-            label="Hobbies"
-            // disabled={true}
-            hint="Enter upto four"
+          placeholder="Enter multiple separated by comma"
+          type="multival"
+          label="Hobbies"
+          // disabled={true}
+          hint="Enter upto four"
           defaultValue={["Walking", "Web Development"]} />
         <Field name="sports" type="multiselect" label="Sports"
           hint="Choose all that apply"
@@ -273,7 +281,7 @@ const MyForm = props => {
               data,
               (k, v) => {
                 if(k === "files") {
-                  return v ? v.map(f => f.name) : [];
+                  return v ? v.map(f => ({name: f.name, type: f.type, size: f.size})) : [];
                 }
                 return v;
               },

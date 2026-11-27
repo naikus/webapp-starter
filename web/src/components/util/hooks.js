@@ -65,6 +65,7 @@ function useAsyncCallImmediate(asyncCall, ...args) {
       };
 
   // setTimeout(() => {
+  /* eslint-disable-next-line */
   execute();
   // }, 1000);
 
@@ -77,8 +78,8 @@ function useAsyncCallImmediate(asyncCall, ...args) {
 
 /**
  * Calls this effect only once (for the first time) and when the deps change
- * @param {function} fn 
- * @param {Array<any>} deps 
+ * @param {function} fn
+ * @param {Array<any>} deps
  */
 function useEffectOnce(fn, deps = []) {
   /** @type {import("react").MutableRefObject<Function|undefined|null>} */
@@ -90,6 +91,7 @@ function useEffectOnce(fn, deps = []) {
     }else {
       return ref.current();
     }
+  /* eslint-disable-next-line */
   }, deps);
 }
 
@@ -99,7 +101,7 @@ function useGlobalKeyListener(when, key, callback) {
         if(e.key === key) {
           window.requestAnimationFrame(callback);
         }
-      }, []);
+      }, [key, callback]);
 
   useEffect(() => {
     if(when) {
@@ -120,7 +122,7 @@ function useGlobalKeyListener(when, key, callback) {
         document.removeEventListener("keyup", listener, true);
       }
     };
-  }, [when, key]);
+  }, [when, key, listener]);
 }
 
 

@@ -10,6 +10,7 @@ import legacy from "@vitejs/plugin-legacy";
 
 // https://vitejs.dev/config/
 const APP_BRANDING = process.env.APP_BRANDING || "default";
+const __dirname = import.meta.dirname;
 
 export default defineConfig({
   root: "./src",
