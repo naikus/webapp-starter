@@ -89,7 +89,7 @@ export default defineConfig([
   reactHooks.configs.flat["recommended"],
   {
     name: "web",
-    basePath: "./web",
+    basePath: "./web/src",
     files: ["**/*.js"],
     /*
     extends: [
