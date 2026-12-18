@@ -15,7 +15,9 @@
     "refresh": "rm -rf ./dist ./node_modules"
   },
   "devDependencies": {
-    "eslint": "^9.11.1"
+    "eslint": "^9.11.1",
+    "eslint-plugin-react": "^7.37.5",
+    "eslint-plugin-react-hooks": "^7.1.1"
   },
   "allowScripts": {
     "better-sqlite3@12.11.1": true
